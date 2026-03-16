@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f7edd0;
+  --foreground: #141414;
+  --brand-red: #d62828;
+  --brand-yellow: #fcbf49;
+  --brand-black: #141414;
+  --surface: #fff8e7;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-brand-red: var(--brand-red);
+  --color-brand-yellow: var(--brand-yellow);
+  --color-brand-black: var(--brand-black);
+  --color-surface: var(--surface);
+  --font-sans: var(--font-manrope);
+  --font-display: var(--font-bebas-neue);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(252, 191, 73, 0.35), transparent 32%),
+    radial-gradient(circle at top right, rgba(214, 40, 40, 0.18), transparent 28%),
+    linear-gradient(180deg, #fff7df 0%, #f7edd0 42%, #f3e4b8 100%);
+  color: var(--foreground);
+  font-family: var(--font-manrope), sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+iframe {
+  border: 0;
+}
+
+::selection {
+  background: rgba(214, 40, 40, 0.22);
+  color: #141414;
+}

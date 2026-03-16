@@ -1,0 +1,110 @@
+[
+  {
+    "name": "Tuki Burger",
+    "description": "Carne a la plancha, cheddar, cebolla crispy, pepinillos y salsa de la casa en pan brioche.",
+    "price": "$8.990",
+    "category": "Sandwich"
+  },
+  {
+    "name": "Churrasco Dinamico",
+    "description": "Churrasco, tomate, palta, americana y mayo casera con pan tostado.",
+    "price": "$9.490",
+    "category": "Sandwich"
+  },
+  {
+    "name": "Barros Luco Tuki",
+    "description": "Laminas de vacuno y queso fundido, terminado con mantequilla tostada.",
+    "price": "$8.490",
+    "category": "Sandwich"
+  },
+  {
+    "name": "Completo Italiano",
+    "description": "Vienesa artesanal, tomate, palta y mayo sobre pan suave recien calentado.",
+    "price": "$4.990",
+    "category": "Completos"
+  },
+  {
+    "name": "Completo Dinamico",
+    "description": "Vienesa, tomate, palta, americana y mayo, con todo el clasico chileno.",
+    "price": "$5.290",
+    "category": "Completos"
+  },
+  {
+    "name": "As Tuki Completo",
+    "description": "Carne salteada, queso, tomate y salsa especial sobre pan de completo.",
+    "price": "$6.990",
+    "category": "Completos"
+  },
+  {
+    "name": "Papas Clasicas",
+    "description": "Papas fritas doradas con sal de merken y mayonesa de ajo para untar.",
+    "price": "$3.990",
+    "category": "Papas Fritas"
+  },
+  {
+    "name": "Papas Cheddar Bacon",
+    "description": "Porcion grande con cheddar cremoso, tocino crocante y cebollin.",
+    "price": "$5.990",
+    "category": "Papas Fritas"
+  },
+  {
+    "name": "Chorrillana Tuki",
+    "description": "Papas fritas, vacuno salteado, cebolla caramelizada, huevo y longaniza.",
+    "price": "$11.990",
+    "category": "Snacks y Chorrillanas"
+  },
+  {
+    "name": "Nuggets Crocantes",
+    "description": "Seis bocados de pollo apanado con salsa barbecue o mostaza miel.",
+    "price": "$4.990",
+    "category": "Snacks y Chorrillanas"
+  },
+  {
+    "name": "Aros de Cebolla",
+    "description": "Aros crujientes con rebozado especiado y dip ahumado.",
+    "price": "$4.490",
+    "category": "Snacks y Chorrillanas"
+  },
+  {
+    "name": "Bebida Lata",
+    "description": "Seleccion de cola, limon y naranja bien heladas.",
+    "price": "$1.990",
+    "category": "Bebestibles"
+  },
+  {
+    "name": "Jugo Natural",
+    "description": "Limon menta o frutilla, servido frio y sin exceso de azucar.",
+    "price": "$2.990",
+    "category": "Bebestibles"
+  },
+  {
+    "name": "Malteada Oreo",
+    "description": "Batido espeso de helado de vainilla con galleta triturada y crema.",
+    "price": "$4.790",
+    "category": "Bebestibles"
+  },
+  {
+    "name": "Brownie Tibio",
+    "description": "Brownie de chocolate servido con salsa de manjar y nuez.",
+    "price": "$3.990",
+    "category": "Postres"
+  },
+  {
+    "name": "Cheesecake de Maracuya",
+    "description": "Porcion cremosa con cobertura citrica y base crocante.",
+    "price": "$4.490",
+    "category": "Postres"
+  },
+  {
+    "name": "Palta Extra",
+    "description": "Cucharada generosa de palta fresca para sumar a tu pedido.",
+    "price": "$1.500",
+    "category": "Adicionales"
+  },
+  {
+    "name": "Queso Fundido",
+    "description": "Extra de queso derretido para sandwiches, papas o completos.",
+    "price": "$1.200",
+    "category": "Adicionales"
+  }
+]
